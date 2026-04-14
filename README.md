@@ -82,7 +82,7 @@ python main.py
 
 ## 📸 Sample Output
 
-(Add your screenshot here)
+![Prediction Output](images/prediction_plot.png)
 
 ---
 
